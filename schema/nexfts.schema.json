@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "nexfts.schema.json/0.3.0",
+  "$id": "nexfts.schema.json/0.4.0",
   "title": "NEXFTS – Neutral Exchange Format for Battery Test Sequences",
-  "description": "Schema for NEXFTS test definition files (version 0.3.0). NEXFTS = Neutral Exchange Format for Battery Test Sequences.",
+  "description": "Schema for NEXFTS test definition files (version 0.4.0). NEXFTS = Neutral Exchange Format for Battery Test Sequences.",
   "type": "object",
   "required": [
     "nexfts_schema_version",
@@ -205,6 +205,15 @@
                   "operator": { "type": "string", "enum": ["less_than", "greater_than", "equal_to", "less_than_or_equal", "greater_than_or_equal"] },
                   "value":    { "type": "number" },
                   "unit":     { "type": "string", "enum": ["V", "mV"] }
+                },
+                "additionalProperties": true
+              },
+              "current": {
+                "type": "object",
+                "properties": {
+                  "operator": { "type": "string", "enum": ["less_than", "greater_than", "equal_to", "less_than_or_equal", "greater_than_or_equal"] },
+                  "value":    { "type": "number" },
+                  "unit":     { "type": "string", "enum": ["A", "mA"] }
                 },
                 "additionalProperties": true
               },
