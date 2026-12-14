@@ -1,2 +1,5 @@
 jsonschema>=4.20
 ruamel.yaml>=0.18
+pyyaml>=6.0.1
+pywin32>=306
+
