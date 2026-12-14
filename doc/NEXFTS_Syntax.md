@@ -1,7 +1,7 @@
 # NEXFTS Test Definition — Syntax Reference
 
 > **NEXFTS** – Neutral Exchange Format for Battery Test Sequences
-> Current schema version: **0.3.0**
+> Current schema version: **0.4.0**
 > Validation: `schema/nexfts.schema.json`
 
 ---
@@ -56,7 +56,7 @@ It consists of five mandatory sections:
 Specifies which schema version the file was written against.
 
 ```yaml
-nexfts_schema_version: "0.3.0"
+nexfts_schema_version: "0.4.0"
 ```
 
 | Field | Type | Required | Format |
@@ -696,6 +696,7 @@ The optional `goto` attribute allows jumping to any step when the condition is s
 
 All four conditions share the same structure: `operator`, `value`, `unit`.
 They can be combined freely within a `limit` block using `logic`.
+The schema validates `current` conditions starting with version 0.4.0.
 
 ```yaml
 limit:
